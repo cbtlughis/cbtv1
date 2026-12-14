@@ -1,0 +1,9 @@
+{
+    "host": "127.0.0.1",
+    "port": 3306,
+    "name": "cbt_gas",
+    "user": "root",
+    "pass": "",
+    "installed": "2026-12-14T04:53:31+07:00",
+    "version": 1
+}
